@@ -1,0 +1,30 @@
+# Environment and secrets
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Output files (optional - uncomment to exclude)
+# output/
+
+# Temp files
+*.tmp
+*.temp
+.cache/
+
+output/

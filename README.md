@@ -273,21 +273,49 @@ A beautiful web interface for easy biodata matching!
 ### Run Locally
 
 ```bash
-# Install dependencies
+# Step 1: Install dependencies
 pip install -r requirements.txt
 
-# Run the app
+# Step 2: Set up API key (choose one option)
+
+# Option A: Google Gemini (FREE - Recommended!)
+# Get free API key from: https://aistudio.google.com/apikey
+export GOOGLE_API_KEY='your-free-gemini-key'
+
+# Option B: Use .env file (create if not exists)
+echo 'GOOGLE_API_KEY=your-free-gemini-key' > .env
+
+# Step 3: Start the UI
 streamlit run app.py
 
-# Open http://localhost:8501 in your browser
+# Step 4: Open browser
+# The app will automatically open, or go to: http://localhost:8501
+```
+
+### Quick Start Commands
+
+```bash
+# Start UI (default port 8501)
+streamlit run app.py
+
+# Start UI on custom port
+streamlit run app.py --server.port 8080
+
+# Start UI in headless mode (for servers)
+streamlit run app.py --server.headless true
+
+# Start UI and open browser automatically
+streamlit run app.py --server.headless false
 ```
 
 ### Features
 - 📤 Upload primary biodata (person looking for match)
 - 📤 Upload multiple secondary biodatas (potential matches)
-- ⚙️ Select AI provider (OpenAI or Ollama)
+- ⚙️ Select AI provider (Gemini FREE, OpenAI, or Ollama)
 - 📊 Progress tracking during extraction
-- 🏆 Ranked match results with scores
+- 🏆 Ranked match results with compatibility scores
+- 💬 Compatibility summary explaining WHY profiles match
+- ✅ Strengths and ⚠️ concerns for each match
 - 📱 Mobile-friendly interface
 
 ### Deploy to Streamlit Cloud (FREE)
